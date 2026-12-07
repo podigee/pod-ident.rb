@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.1.12]
+
+- Detect `podchaser-language-downloader` as a bot
+
 ## [1.1.11]
 
 - Detect Podigee's own internal HTTP clients as bots

@@ -37,3 +37,10 @@
   test:
     userAgents:
     - userAgent: Python/3.10 aiohttp/3.9.5
+- app: Podchaser language downloader
+  match:
+    regex: "^podchaser-language-downloader/"
+  platform: bot
+  test:
+    userAgents:
+    - userAgent: podchaser-language-downloader/1.0
